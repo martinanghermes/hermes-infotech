@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { ThemeProvider } from './hooks/useTheme';
 import { Navbar } from './components/Navbar';
 import { BackToTop } from './components/BackToTop';
@@ -31,6 +32,7 @@ function App() {
         <Footer />
         <BackToTop />
       </div>
+      <Analytics />
     </ThemeProvider>
   );
 }
