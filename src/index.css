@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    @apply bg-white text-navy-500;
+    @apply dark:bg-navy-700 dark:text-navy-50;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  ::selection {
+    @apply bg-accent-blue text-white;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl bg-white/70 dark:bg-navy-600/60;
+    @apply border border-white/20 dark:border-white/10;
+  }
+
+  .glass-card {
+    @apply backdrop-blur-lg bg-white/60 dark:bg-navy-600/50;
+    @apply border border-navy-100/40 dark:border-white/10;
+  }
+
+  .accent-text {
+    @apply bg-accent-gradient bg-clip-text text-transparent;
+  }
+
+  .accent-bg {
+    @apply bg-accent-gradient;
+  }
+
+  .section-pad {
+    @apply px-4 sm:px-6 lg:px-8;
+    @apply py-20 lg:py-28;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-navy-50 dark:bg-navy-800;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-accent-gradient rounded-full;
+}
